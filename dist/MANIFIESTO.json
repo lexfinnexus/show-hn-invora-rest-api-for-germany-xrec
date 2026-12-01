@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "id": "3290a28508164b8fd66c212c214b3a96ca147536778921f3aa70fb095d7a5e70",
+  "titulo": "Show HN: Invora– REST API for Germany XRechnung 3.0(KoSIT) & Saudi Zatca Phase 2",
+  "slug": "show-hn-invora-rest-api-for-germany-xrec",
+  "repo": "https://github.com/lexfinnexus/show-hn-invora-rest-api-for-germany-xrec",
+  "fecha": "2026-12-01T10:33:22.202783+00:00",
+  "archivos": {
+    "README.md": "68dfa01776b4f133124974289632f7c86067b4821e547a8db7ed36c2a3e5125d",
+    "INFORME_PRELIMINAR.md": "c37f6f0448845e4bec0c188eb5867085365565764a7d4e05c9d33e3f6b59ccba",
+    "INFORME_LEGAL.md": "83e65f3a0053e078809c7e2487d96cefb1e09db9d777a8f3b1ccfc3f9e9baba3",
+    "legal/DECLARACION_DE_ACCESIBILIDAD.md": "cd1b02ef7e4054de870ec36c1de9ad2f544617c8e3c71feb2faaa52772cb9dcb",
+    "legal/GOVERNANCE.md": "9852656cd4b6e28cb3e84a5d32f09f9899b87cc2c5a1389f55a6cd18287ee41f",
+    "legal/POLITICA_DE_PRIVACIDAD.md": "7c5efb2acd2467b7f9ab98bf16e22d15e4c9f3467a59dfaedcd825fd09b5cbb5",
+    "legal/POLITICA_DE_SEGURIDAD.md": "b35da7e9e46464879130f6349c93acb4a271117d40f641416249d7057b91f622",
+    "LICENSE": "9da16d3eb1cba16e0ff94116c7352d0612aa8898960e59a733134c1a9d40449c"
+  }
+}
